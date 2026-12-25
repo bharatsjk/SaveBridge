@@ -1,0 +1,7 @@
+outputs/
+work/
+*.sav
+*.sra
+*.srm
+*.z64
+.DS_Store
